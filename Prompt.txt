@@ -1,0 +1,23 @@
+Crea un sitio web completo sobre la serie Bleach. 
+El proyecto debe estar organizado en carpetas: css, js, img. 
+
+Archivos HTML requeridos:
+- index.html
+- personajes.html (con menú desplegable: Soul Society, Arrancar, Quincy, Otros)
+- arcos.html (con menú desplegable que incluya todos los arcos de la serie)
+- galeria.html (galería de imágenes vía CDN usando Glightbox)
+- contacto.html
+
+Requisitos de diseño:
+- Maquetado con Flexbox.
+- Diseño responsive con menú hamburguesa para móviles y tablets.
+- Estilo visual inspirado en Bleach: moderno, oscuro pero elegante, con tipografía fuerte y detalles naranjas/blancos/negros.
+- Pocas animaciones, pero visualmente atractivo y optimizado.
+- Footer con iconos de redes sociales (Instagram, Facebook, X, WhatsApp) y sección de legales.
+- Usa imágenes ilustrativas en cada sección.
+- La galería debe estar conectada a Glightbox vía CDN para mostrar imágenes en modal.
+- El menú desplegable debe ser funcional y claro.
+- El sitio debe transmitir la estética de Bleach, con un aire anime pero moderno.
+
+Objetivo:
+Un sitio web atractivo, optimizado y responsive, con estilo Bleach, que sea fácil de navegar y visualmente impactante.
